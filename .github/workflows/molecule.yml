@@ -102,6 +102,7 @@ jobs:
           molecule test
         env:
           PY_COLORS: 1
+          ANSIBLE_INJECT_FACT_VARS: "false"
           ANSIBLE_FORCE_COLOR: 1
           ANSIBLE_ROLES_PATH: ~/.ansible/roles:${GITHUB_WORKSPACE}/ansible-role-rclone
           image: ${{ matrix.distro.image }}
